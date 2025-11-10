@@ -1,0 +1,11 @@
+import datetime
+print(datetime.date.today())
+print(datetime.date.today().strftime("%Y"))
+print(datetime.date.today().strftime("%B"))
+print(datetime.date.today().strftime("%D"))
+print(datetime.date.today().strftime("%d"))
+print("Week number of the month is",datetime.date.today().strftime("%W"))
+print("Week day of the week is",datetime.date.today().strftime("%w"))
+print("Week number of the month is",datetime.date.today().strftime("%A"))
+print("Day number of the year is",datetime.date.today().strftime("%j"))
+print("Time",datetime.datetime.now())
