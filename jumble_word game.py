@@ -49,7 +49,6 @@ def play():
     c=input("Press 1 to continue and 0 to quit:")
     if c=='0':
         thank(p1name,p2name,pp1,pp2)
-        break
         
     turn=turn+1
 play()  
